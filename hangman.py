@@ -65,5 +65,4 @@ if wrong_guesses == max_wrong_guesses:
     print("The correct word was:", secret_word)
 
 print("\nThank you for playing Hangman!")
-input("\nPress Enter to exit...")
-play_again = input("Do you want to play again? (y/n): ").lower()
+input("\nPress Enter to exit...") .lower()
